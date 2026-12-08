@@ -137,3 +137,8 @@ More offline Agent Skills by the same author — one focused skill per repo:
 ---
 
 **Keywords:** agent skills, AI agent JSON, JSON validator, JSON formatter, JSON diff, Claude Code skills, Cursor skills, offline JSON tool, Python JSON CLI, JSON query
+
+
+🔗 **New free skills:** [Universal Brain](https://github.com/megaartaiking-cmd/universal-ai-upgrade), [Viral Faceless Shorts Machine](https://github.com/megaartaiking-cmd/viral-faceless-shorts-machine), [Awwwards Website Designer](https://github.com/megaartaiking-cmd/awwwards-website-designer), [Faceless YouTube Automation](https://github.com/megaartaiking-cmd/faceless-youtube-automation), [Code Debugger](https://github.com/megaartaiking-cmd/code-debugger-incident-fixer) — more free AI skills on [Agensi.io](https://www.agensi.io) and https://github.com/megaartaiking-cmd
+
+⭐ Star this repo if it helps you.
