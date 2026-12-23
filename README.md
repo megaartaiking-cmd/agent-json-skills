@@ -112,6 +112,17 @@ Yes — that is the point. It is a small Python script with no dependencies.
 **Can I add a skill?**
 Yes — copy `skills/json-data/` as a template, write a SKILL.md with a clear name, description, workflow, and rules, and open a pull request.
 
+## Troubleshooting
+
+**`python` is not recognized / command not found**
+Try `python3` on macOS/Linux or `py` on Windows in place of `python` in every command above — same tool, same arguments. If neither works, install Python 3.9+ and reopen your terminal.
+
+**`get` cannot find my value**
+Check the dot path against the real keys: run `python tools/jsontool.py flatten data.json flat.json` and copy the exact dot-separated key from the flattened file. Remember list items use numbers, e.g. `orders.0.item` for the first order.
+
+**Where did my output go?**
+Commands that write a file never overwrite the input — the result is in the new file you named (for example `pretty.json`), in the folder you ran the command from.
+
 ## Contributing
 
 Issues and pull requests are welcome. Keep skills small, one job per skill, with a tested command in `tools/jsontool.py`. Please do not add dependencies — stdlib only.
