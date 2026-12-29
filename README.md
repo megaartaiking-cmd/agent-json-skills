@@ -123,6 +123,18 @@ Check the dot path against the real keys: run `python tools/jsontool.py flatten 
 **Where did my output go?**
 Commands that write a file never overwrite the input — the result is in the new file you named (for example `pretty.json`), in the folder you ran the command from.
 
+## 🧭 A Safe Workflow for an Unfamiliar JSON File
+
+When someone hands you a JSON file you have never seen, this order keeps you from editing blind:
+
+1. **Validate first** — confirm the file parses at all before drawing conclusions from it.
+2. **Flatten to see the shape** — a flat list of dot paths shows every key and nesting level at a glance, which is much easier to scan than deeply nested braces.
+3. **Query the values you care about** — pull out specific paths instead of copying the whole file into a chat or editor.
+4. **Edit a copy, not the original** — keep the untouched file so you can diff your version against it and see exactly what changed.
+5. **Validate again after editing** — a trailing comma or missing quote is easy to introduce and cheap to catch now.
+
+The same sequence works well when an agent is doing the editing: validate, inspect, change, diff, re-validate.
+
 ## Contributing
 
 Issues and pull requests are welcome. Keep skills small, one job per skill, with a tested command in `tools/jsontool.py`. Please do not add dependencies — stdlib only.
